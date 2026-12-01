@@ -102,4 +102,4 @@ Attrition rate broken down by department and job role, hire date, business trave
 
 **Muneeza Syed**
 Data Analyst | [Linkedin.com/](https://www.linkedin.com/in/muneeza-syed-mia)
-Email: muneezasyed450"gmail.com
+Email: muneezasyed450@gmail.com
